@@ -1,0 +1,105 @@
+{
+  "members": [
+    {
+      "member_id": "2026001",
+      "name": "林小满",
+      "group": "开发组",
+      "activity_score": 92.0,
+      "schedule": [
+        { "weekday": 1, "start": "08:00", "end": "09:40" },
+        { "weekday": 3, "start": "14:00", "end": "15:40" }
+      ],
+      "past_selections": 1,
+      "last_selected_at": "2026-12-01T19:30:00",
+      "tags": ["Python", "后端"]
+    },
+    {
+      "member_id": "2026002",
+      "name": "陈思远",
+      "group": "开发组",
+      "activity_score": 78.5,
+      "schedule": [
+        { "weekday": 2, "start": "10:00", "end": "11:40" },
+        { "weekday": 4, "start": "19:00", "end": "20:30" }
+      ],
+      "past_selections": 3,
+      "last_selected_at": "2026-12-10T20:00:00",
+      "tags": ["前端", "TypeScript"]
+    },
+    {
+      "member_id": "2026003",
+      "name": "周雨桐",
+      "group": "设计组",
+      "activity_score": 86.0,
+      "schedule": [
+        { "weekday": 1, "start": "14:00", "end": "16:30" },
+        { "weekday": 5, "start": "09:00", "end": "11:30" }
+      ],
+      "past_selections": 0,
+      "last_selected_at": null,
+      "tags": ["UI", "Figma"]
+    },
+    {
+      "member_id": "2026004",
+      "name": "张子轩",
+      "group": "开发组",
+      "activity_score": 45.0,
+      "schedule": [
+        { "weekday": 3, "start": "19:00", "end": "21:00" }
+      ],
+      "past_selections": 4,
+      "last_selected_at": "2026-12-15T19:15:00",
+      "tags": ["Git", "Linux"]
+    },
+    {
+      "member_id": "2026005",
+      "name": "李若曦",
+      "group": "运营组",
+      "activity_score": 95.0,
+      "schedule": [
+        { "weekday": 2, "start": "14:00", "end": "15:40" }
+      ],
+      "past_selections": 2,
+      "last_selected_at": "2026-12-05T18:45:00",
+      "tags": ["活动策划", "文案"]
+    },
+    {
+      "member_id": "2026006",
+      "name": "王宇航",
+      "group": "运营组",
+      "activity_score": 28.0,
+      "schedule": [
+        { "weekday": 4, "start": "08:00", "end": "11:40" },
+        { "weekday": 5, "start": "14:00", "end": "15:40" }
+      ],
+      "past_selections": 5,
+      "last_selected_at": "2026-12-16T21:00:00",
+      "tags": ["摄影"]
+    },
+    {
+      "member_id": "2026007",
+      "name": "赵一鸣",
+      "group": "设计组",
+      "activity_score": 64.0,
+      "schedule": [
+        { "weekday": 3, "start": "10:00", "end": "11:40" }
+      ],
+      "past_selections": 1,
+      "last_selected_at": null,
+      "tags": ["海报", "剪辑"]
+    },
+    {
+      "member_id": "2026008",
+      "name": "刘佳琪",
+      "group": "开发组",
+      "activity_score": 81.0,
+      "schedule": [
+        { "weekday": 2, "start": "19:00", "end": "20:30" },
+        { "weekday": 4, "start": "14:00", "end": "15:40" }
+      ],
+      "past_selections": 0,
+      "last_selected_at": null,
+      "tags": ["Python", "测试"]
+    }
+  ]
+}
